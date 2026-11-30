@@ -482,7 +482,7 @@ papers:
     stages: [other]
     year: 2026
     badges: ""
-    title: "One Construct, Many Names: Synonyms Yield Divergent Judgements"
+    title: "One Construct, Many Names: Synonyms Yield Divergent LLM Judgements"
     authors: "<strong>Alexander Spangher</strong>, Daniel E. Ho, Sanmi Koyejo, Diyi Yang."
     venue: "<strong>Preprint</strong> 2026."
     venue_short: "Preprint 2026"
